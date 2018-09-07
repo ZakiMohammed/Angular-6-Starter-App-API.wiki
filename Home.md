@@ -1,6 +1,6 @@
 Create DB with following tables and data to jump start:
 
-`/****** Object:  Table [dbo].[Contact]    Script Date: 24-08-2018 18:25:57 ******/
+/****** Object:  Table [dbo].[Contact]    Script Date: 24-08-2018 18:25:57 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -113,4 +113,4 @@ INSERT [dbo].[User] ([ID], [UserName], [Password], [Email], [Mobile]) VALUES (4,
 INSERT [dbo].[User] ([ID], [UserName], [Password], [Email], [Mobile]) VALUES (5, N'josh', N'josh123', N'josh@gmail.com', N'7788552255')
 INSERT [dbo].[User] ([ID], [UserName], [Password], [Email], [Mobile]) VALUES (6, N'justin', N'justin', N'justin@gmail.com', N'8877665588')
 INSERT [dbo].[User] ([ID], [UserName], [Password], [Email], [Mobile]) VALUES (7, N'alex', N'alex123', N'alex@gmail.com', N'5588776655')
-SET IDENTITY_INSERT [dbo].[User] OFF`
+SET IDENTITY_INSERT [dbo].[User] OFF
